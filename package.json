@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -10,5 +11,9 @@
   },
   "scripts": {
     "start": "nodemon index.js"
+=======
+  "dependencies": {
+    "mongoose": "^9.3.0"
+>>>>>>> ac29d4cb07aa2cd08ae9a8013efb66827ba6c8a9
   }
 }
